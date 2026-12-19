@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TypeScript Practice</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      margin: 0;
+      padding: 24px;
+      transition: background-color 0.3s ease;
+    }
+    .card {
+      max-width: 480px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    }
+    label { display: block; margin-top: 12px; font-size: 14px; }
+    input, select {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 8px 10px;
+      margin-top: 4px;
+    }
+    button { margin-top: 16px; padding: 10px 16px; cursor: pointer; }
+    #result { margin-top: 16px; font-weight: 600; }
+    #colors { margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Привітання</h1>
+
+    <label for="name">Ім'я</label>
+    <input id="name" type="text" value="Аліна" />
+
+    <label for="age">Вік</label>
+    <input id="age" type="number" value="22" />
+
+    <label for="hobby">Хобі</label>
+    <input id="hobby" type="text" value="фотографія" />
+
+    <label for="exp">Років досвіду у хобі</label>
+    <input id="exp" type="number" value="6" />
+
+    <label for="color">Колір фону сторінки</label>
+    <select id="color">
+      <option value="">— обери колір —</option>
+    </select>
+
+    <button id="run" type="button">Запустити скрипт</button>
+
+    <div id="result"></div>
+    <div id="colors"></div>
+  </div>
+
+  <script src="dist/script.js"></script>
+</body>
+</html>
